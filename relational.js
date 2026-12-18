@@ -1,0 +1,7 @@
+console.log(100 > 1000)
+console.log(200 < 100)
+console.log(300 >= 500)
+console.log(500 <= 700)
+console.log(400 == 900)
+console.log(800 != 400)
+console.log(3000 === 2000)
